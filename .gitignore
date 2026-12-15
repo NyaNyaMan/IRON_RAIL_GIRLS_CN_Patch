@@ -1,0 +1,21 @@
+# Build artifacts & IDE files
+plugin/bin/
+plugin/obj/
+*.user
+*.suo
+.vs/
+
+# Game reverse-engineering / extracted assets (never commit)
+analysis/
+
+# Third-party downloaded runtimes, fonts, and release archives
+deps/
+dist/
+
+# Local helper scripts
+tools/
+gen_translations.py
+
+# Logs & temp files
+*.log
+*.tmp
