@@ -9,6 +9,19 @@
 
 ---
 
+## 汉化效果预览
+
+**基地界面与菜单路牌**
+![基地界面与菜单路牌](docs/previews/base_menu.jpg)
+
+**关卡选择与勋章说明**
+![关卡选择与勋章说明](docs/previews/stage_select.jpg)
+
+**战斗 Boss 警报与剧情对白**
+![战斗 Boss 警报与剧情对白](docs/previews/combat_dialogue.jpg)
+
+---
+
 ## 下载与安装
 
 请前往本仓库右侧 **[Releases](../../releases)** 页面下载最新的 `IRON_RAIL_GIRLS_CN_Patch_v1.0.zip`（Release 附件已整合好 BepInEx 运行时、汉化插件、词库与开源字体）。
@@ -54,6 +67,8 @@
 ## 仓库结构与自行编译
 
 ```text
+├── docs/
+│   └── previews/            # 仓库展示用汉化效果预览图
 ├── plugin/                  # BepInEx 5 + Harmony C# 插件源码 (.NET Standard 2.1)
 ├── translations/
 │   ├── dialogue.csv         # 146 条剧情对话及角色名译文
