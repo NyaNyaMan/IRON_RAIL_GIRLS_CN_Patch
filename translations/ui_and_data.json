@@ -143,12 +143,14 @@
     "外す:左クリック": "卸下：左键点击"
   },
   "standalone_texts": {
+    "AUDIO": "音频",
     "Add": "编入",
     "BASE": "基地",
     "Beyond this fog lies the place where we belong. Let’s face our final battle.": "穿过这片浓雾，便是我们的归宿。迎战最终决战吧。",
     "Buy": "购买",
     "Damage only to aircraft\nShots: X\nDamage: X\nReload time: X": "仅对空中敌机造成伤害\n弹数：X\n攻击力：X\n装填时间：X",
     "Equip": "装备",
+    "GRAPHICS": "画面",
     "Hey Hana, whenever you take down an enemy, check their pockets first. Hearing the clinking of gold coins is the absolute best form of therapy on the battlefield.": "喂，哈娜，干掉敌人第一件事就是摸口袋。听金币叮当响，可是战场上最治愈的声音。",
     "Loading...": "加载中……",
     "MISSION COMPLETE": "任务完成",
@@ -161,6 +163,7 @@
     "SKIP : SPACE": "跳过 : SPACE",
     "STAGE 1": "STAGE 1",
     "STAGE SELECT": "关卡选择",
+    "SYSTEM": "系统",
     "TITLE": "标题",
     "WARNING!!": "警报！！",
     "WEAPON": "火力等级",
